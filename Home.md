@@ -1,1 +1,35 @@
-Welcome to the MailZen wiki!
+# MailZen Wiki
+
+MailZen is a Windows WPF desktop app for Outlook cleanup using category-based Inbox Review, Outlook-side user review, and relearn from final outcomes.
+
+Current documented product version: `1.2.0`
+
+This wiki is the quick-start layer for the project. The detailed technical reference and user manual live in:
+
+- `Docs/MailZen_Architecture_and_User_Manual.md`
+
+## Start Here
+
+- [[Inbox Review Workflow]]
+- [[Architecture Overview]]
+- [[Advanced Tools]]
+- [[Setup and Build]]
+- [[Troubleshooting and Logs]]
+- [[Versioning and Documentation Sync]]
+
+## Product Direction
+
+MailZen is currently centered on a single visible workflow:
+
+1. Categorize Inbox with `MailZen: Keep`, `MailZen: Review`, and `MailZen: Delete`
+2. Review directly in Outlook
+3. Sync the final Outlook outcome back into MailZen
+4. Re-run categorization with the updated learning
+
+## Quick Notes
+
+- Categories are review aids, not the final truth.
+- The final truth is where the email ended up after user review.
+- `Inbox` means the user kept it.
+- `Deleted Items` means the user deleted it.
+- Items moved somewhere else are treated as unresolved in the current implementation.
