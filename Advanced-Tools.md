@@ -17,6 +17,7 @@ Core options:
 
 - select one or more accounts
 - choose date range and folder options
+- optionally include Sent Items and Deleted Items in the extract
 - optionally include read inbox email
 - optionally apply `MailZen:` categories during the run
 - optionally save an XLSX workbook

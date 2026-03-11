@@ -23,9 +23,9 @@ That means:
 
 ## Current Version
 
-- App version: `1.2.0`
-- Main manual version: `1.2.0`
-- Wiki content target: `1.2.0`
+- App version: `1.3.0`
+- Main manual version: `1.3.0`
+- Wiki content target: `1.3.0`
 
 ## Release Checklist
 

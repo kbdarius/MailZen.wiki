@@ -1,6 +1,6 @@
 # Inbox Review Workflow
 
-This is the primary MailZen workflow in version `1.2.0`.
+This is the primary MailZen workflow in version `1.3.0`.
 
 ## Goal
 
@@ -10,11 +10,12 @@ MailZen categorizes inbox mail, the user reviews it in Outlook, and MailZen rele
 
 1. Open the `Inbox Review` tab.
 2. Select exactly one Outlook account.
-3. Choose the date range and whether read inbox email should be included.
+3. Choose the date range and decide whether read Inbox email should also be tagged for review.
 4. Click `Categorize Inbox`.
-5. Open Outlook and review the tagged inbox directly.
-6. When finished, return to MailZen and click `Sync Review + Relearn`.
-7. Run `Categorize Inbox` again when you want refreshed recommendations using the updated learning.
+5. MailZen uses read Inbox, Sent Items, and Deleted Items in the same date range as scoring context, then tags the target Inbox emails.
+6. Open Outlook and review the tagged inbox directly.
+7. When finished, return to MailZen and click `Sync Review + Relearn`.
+8. Run `Categorize Inbox` again when you want refreshed recommendations using the updated learning.
 
 ## Category Meanings
 
@@ -27,6 +28,7 @@ MailZen categorizes inbox mail, the user reviews it in Outlook, and MailZen rele
 - Review mail in Outlook, not inside MailZen.
 - Do not rely on manually changing categories as the teaching signal.
 - The strongest feedback is the final location of the email after review.
+- Leave the read-Inbox checkbox off when you want MailZen to tag only unread mail, but remember the app still uses read Inbox, Sent Items, and Deleted Items as scoring context for that run.
 
 ## What MailZen Learns From
 

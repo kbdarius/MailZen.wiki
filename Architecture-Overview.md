@@ -24,10 +24,11 @@ MailZen uses a local-first WPF and MVVM architecture with Outlook COM integratio
 
 1. MailZen connects to Outlook and enumerates stores.
 2. The user selects one account and runs inbox categorization.
-3. MailZen scores inbox mail and applies `MailZen:` categories in Outlook.
-4. The user reviews mail directly in Outlook.
-5. MailZen compares the saved review session with current `Inbox` and `Deleted Items`.
-6. The learned profile is updated and future scoring adjusts accordingly.
+3. MailZen gathers read Inbox, Sent Items, and Deleted Items in the same range as scoring context.
+4. MailZen scores inbox mail and applies `MailZen:` categories only to the target Inbox review set.
+5. The user reviews mail directly in Outlook.
+6. MailZen compares the saved review session with current `Inbox` and `Deleted Items`.
+7. The learned profile is updated and future scoring adjusts accordingly.
 
 ## Local Storage
 
