@@ -16,6 +16,7 @@
 ### `Sync Review + Relearn` Reports Unresolved Items
 
 - Confirm the reviewed emails ended up in either `Inbox` or `Deleted Items`
+- MailZen now tries exact `EntryID` matches first and then falls back to normalized sender, subject, and received time
 - If a message was moved to another folder, the current implementation does not treat that as a reliable keep or delete signal
 
 ### Categories Visible but Formatting Not Applied

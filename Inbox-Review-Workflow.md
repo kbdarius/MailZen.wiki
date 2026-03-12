@@ -1,6 +1,6 @@
 # Inbox Review Workflow
 
-This is the primary MailZen workflow in version `1.3.0`.
+This is the primary MailZen workflow in version `1.3.1`.
 
 ## Goal
 
@@ -46,4 +46,4 @@ This keeps the workflow Outlook-first:
 
 ## Current Limitation
 
-The sync step currently matches reviewed messages using sender, normalized subject, and received time. Messages moved to folders other than `Inbox` or `Deleted Items` are reported but not learned from in the current version.
+The sync step now tries exact `EntryID` matches first and then falls back to normalized sender, subject, and received time. Messages moved to folders other than `Inbox` or `Deleted Items` are still reported but not learned from in the current version.

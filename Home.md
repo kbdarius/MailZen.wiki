@@ -2,7 +2,7 @@
 
 MailZen is a Windows WPF desktop app for Outlook cleanup using category-based Inbox Review, Outlook-side user review, and relearn from final outcomes.
 
-Current documented product version: `1.3.0`
+Current documented product version: `1.3.1`
 
 This wiki is the quick-start layer for the project. The detailed technical reference and user manual live in:
 
