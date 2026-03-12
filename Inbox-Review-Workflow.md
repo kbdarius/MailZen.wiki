@@ -6,6 +6,24 @@ This is the primary MailZen workflow in version `1.3.1`.
 
 MailZen categorizes inbox mail, the user reviews it in Outlook, and MailZen relearns from the final result.
 
+## Visual Flow
+
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant M as MailZen
+    participant O as Outlook
+
+    U->>M: Choose account and date range
+    U->>M: Click Categorize Inbox
+    M->>O: Score Inbox and apply categories
+    U->>O: Review by MailZen category
+    U->>O: Delete junk and leave wanted mail
+    U->>M: Click Sync Review + Relearn
+    M->>O: Check Inbox and Deleted Items
+    M-->>U: Update learning summary
+```
+
 ## Step-by-Step
 
 1. Open the `Inbox Review` tab.

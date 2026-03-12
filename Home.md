@@ -27,6 +27,19 @@ MailZen is currently centered on a single visible workflow:
 4. Sync the final Outlook outcome back into MailZen
 5. Re-run categorization with the updated learning
 
+## End-to-End Flow
+
+```mermaid
+graph LR
+    A[Categorize Inbox] --> B[Review in Outlook]
+    B --> C[Delete true junk]
+    B --> D[Leave wanted mail in Inbox]
+    C --> E[Sync Review + Relearn]
+    D --> E
+    E --> F[MailZen updates learning]
+    F --> G[Run Categorize Inbox again]
+```
+
 ## Quick Notes
 
 - Categories are review aids, not the final truth.
