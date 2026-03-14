@@ -1,6 +1,6 @@
 ﻿# Inbox Review Workflow
 
-This is the primary MailZen workflow in version `1.4.0`.
+This is the primary MailZen workflow in version `1.4.1`.
 
 ## Goal
 
