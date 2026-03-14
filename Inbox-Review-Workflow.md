@@ -1,6 +1,6 @@
-# Inbox Review Workflow
+﻿# Inbox Review Workflow
 
-This is the primary MailZen workflow in version `1.3.1`.
+This is the primary MailZen workflow in version `1.4.0`.
 
 ## Goal
 
@@ -40,6 +40,11 @@ sequenceDiagram
 - `MailZen: Keep`: likely keep, but the user can still delete false keeps
 - `MailZen: Review`: uncertain, user decides keep or delete
 - `MailZen: Delete`: likely delete, but the user can still keep false deletes by leaving them in Inbox
+- `MailZen: Temp`: transient/one-time emails (verification codes, shipping confirmations, device-auth notices). No manual action needed - MailZen auto-expires these as Delete after the configured TTL (default 48 h).
+
+## Temp Email TTL
+
+MailZen: Temp emails expire automatically. The TTL is set in **Settings > General** under "Temp Email Expiry". After that many hours, Sync Review + Relearn re-tags them as `MailZen: Delete`. The default is 48 hours.
 
 ## Best User Behavior
 

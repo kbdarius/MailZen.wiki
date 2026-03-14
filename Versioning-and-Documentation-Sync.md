@@ -1,4 +1,4 @@
-# Versioning and Documentation Sync
+﻿# Versioning and Documentation Sync
 
 MailZen uses a strict version-sync rule between the app and its main repository manual.
 
@@ -21,11 +21,17 @@ That means:
 - when user steps change, update `Inbox Review Workflow`
 - when architecture changes, update `Architecture Overview`
 
+## Documentation Tooling Notes
+
+- Personal editor settings such as local `.vscode` Markdown export configuration are not part of the tracked MailZen software version.
+- Generated HTML exports and working screenshot captures are documentation artifacts, not release metadata.
+- If Mermaid HTML export behaves differently across machines, verify the local VS Code Markdown tooling separately from the MailZen app version.
+
 ## Current Version
 
-- App version: `1.3.1`
-- Main manual version: `1.3.1`
-- Wiki content target: `1.3.1`
+- App version: `1.4.0`
+- Main manual version: `1.4.0`
+- Wiki content target: `1.4.0`
 
 ## Release Checklist
 
